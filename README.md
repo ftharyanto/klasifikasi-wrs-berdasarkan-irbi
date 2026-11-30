@@ -3,10 +3,6 @@
 
 Proyek ini mengklasifikasikan lokasi stasiun WRS berdasarkan paparan risiko gempa bumi dan tsunami pada tingkat kabupaten/kota berdasarkan data Indeks Risiko Bencana Indonesia (IRBI) 2025.
 
----
-
-# Ketentuan Klasifikasi Lokasi WRS
-
 ## 1. Tujuan
 
 Mengklasifikasikan lokasi stasiun WRS (Warning Receiver System) berdasarkan paparan risiko gempa bumi dan tsunami menurut Indeks Risiko Bencana Indonesia (IRBI) 2025 pada tingkat kabupaten/kota.
@@ -57,13 +53,13 @@ Tanggal: 29 November 2026
 
 ---
 
-# Buka File .rgis Melalui Web
+## 8. Buka File .rgis Melalui Web
 
 https://web.rustgis.app/?project=https%3A%2F%2Fraw.githubusercontent.com%2Fftharyanto%2Firbi-2025-risiko-bencana%2Fmain%2FIRBI_2025_Risiko_Bencana.rgis
 
 ---
 
-# Referensi
+## 9. Referensi
 
 * Badan Nasional Penanggulangan Bencana (BNPB). (2026). Indeks Risiko Bencana Indonesia (IRBI) Tahun 2025 (Vol. 04, No. 04). Jakarta: BNPB. Diakses melalui InaRISK: https://inarisk.bnpb.go.id
 * Badan Nasional Penanggulangan Bencana (BNPB). InaRISK Geospatial Services. https://gis.bnpb.go.id
