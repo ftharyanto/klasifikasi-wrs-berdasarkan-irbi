@@ -55,7 +55,7 @@ Tanggal: 29 November 2026
 
 ## 8. Buka File .rgis Melalui Web
 
-https://web.rustgis.app/?project=https%3A%2F%2Fraw.githubusercontent.com%2Fftharyanto%2Firbi-2025-risiko-bencana%2Fmain%2FIRBI_2025_Risiko_Bencana.rgis
+https://web.rustgis.app/?project=https%3A%2F%2Fraw.githubusercontent.com%2Fftharyanto%2Fklasifikasi-wrs-berdasarkan-irbi%2Fmain%2FIRBI_2025_Risiko_Bencana.rgis
 
 ---
 
