@@ -1,5 +1,4 @@
-# IRBI 2025 — Risiko Gempabumi & Tsunami
-## Klasifikasi Lokasi WRS (Warning Receiver System)
+# Klasifikasi Lokasi WRS (Warning Receiver System)
 
 Proyek ini mengklasifikasikan lokasi stasiun WRS berdasarkan paparan risiko gempa bumi dan tsunami pada tingkat kabupaten/kota berdasarkan data Indeks Risiko Bencana Indonesia (IRBI) 2025.
 
